@@ -15,7 +15,7 @@ jumps over the lazy dog</pre><p>Huruf + spasi</p></div>
   items.push(value);
 }</pre><p>Simbol + indentasi + sintaks</p></div>
 </div>
-<p class="case-caption">Perumusan masalah ini berasal dari PRD awal. Riset awal berbantuan AI yang dilakukan setelahnya masih eksploratif, bukan bukti bahwa kemampuan mengetik menurun.</p>
+<p class="case-caption">Perumusan masalah ini berasal dari PRD awal. Riset awal berbantuan AI yang dilakukan setelahnya masih eksploratif, bukan bukti bahwa kemampuan mengetik menurun. Coba ketik tanda kurung, JOIN, dan ekspresi slice di <a class="practice-example" href="https://codestroke.dev/learn/code-typing-drills">latihan C++, SQL, dan Python</a>.</p>
 </div>
 </section>
 

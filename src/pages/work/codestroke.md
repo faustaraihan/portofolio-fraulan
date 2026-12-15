@@ -14,7 +14,7 @@ jumps over the lazy dog</pre><p>Letters + spaces</p></div>
   items.push(value);
 }</pre><p>Symbols + indentation + syntax</p></div>
 </div>
-<p class="case-caption">Framing from the early PRD. Later AI desk research is exploratory—not proof of a typing decline.</p>
+<p class="case-caption">Framing from the early PRD. Later AI desk research is exploratory—not proof of a typing decline. Try typing brackets, joins and slices in the <a class="practice-example" href="https://codestroke.dev/learn/code-typing-drills">C++, SQL and Python practice drills</a>.</p>
 </div>
 </section>
 
